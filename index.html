@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11100f">
+  <title>NOIR Café | منوی کافه</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#" data-page="home" aria-label="صفحه اصلی">
+      <span class="brand-mark">N<span>•</span></span>
+      <span><b>NOIR</b><small>COFFEE HOUSE</small></span>
+    </a>
+    <nav class="desktop-nav">
+      <button class="nav-link active" data-page="home">خانه</button>
+      <button class="nav-link" data-page="cold">نوشیدنی سرد</button>
+      <button class="nav-link" data-page="hot">نوشیدنی گرم</button>
+      <button class="nav-link" data-page="dessert">دسر و کیک</button>
+      <button class="nav-link" data-page="about">درباره ما</button>
+    </nav>
+    <button class="cart-top" id="openCart"><span class="bag-icon">▱</span><span>سبد سفارش</span><b id="cartCount">۰</b></button>
+  </header>
+
+  <main>
+    <section class="page active" id="page-home">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><i></i> یک تجربه، فراتر از قهوه</div>
+          <h1>لحظه‌ات را<br><em>خوش‌طعم</em> کن.</h1>
+          <p>از عطر اولین اسپرسو تا آخرین لقمه دسر؛ اینجا برای مکث‌های کوچک و حال خوب‌های بزرگ ساخته شده.</p>
+          <div class="hero-actions">
+            <button class="btn-gold" data-page="hot">دیدن منو <span>↙</span></button>
+            <span class="hero-note">SPECIALTY COFFEE · EST. 2024</span>
+          </div>
+          <div class="hero-stats"><div><b>۱۲+</b><small>ترکیب اختصاصی</small></div><div><b>۱۰۰٪</b><small>عشق به جزئیات</small></div><div><b>۰۱</b><small>جای همیشگی تو</small></div></div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-orbit"></div>
+          <img src="assets/latte-art.jpg" alt="قهوه و فضای کافه">
+          <div class="floating-label"><span>NOIR SIGNATURE</span><b>Slow down.<br>Sip better.</b></div>
+          <div class="vertical-word">THE ART OF COFFEE</div>
+        </div>
+      </div>
+      <section class="quick-about">
+        <div class="quick-about-copy">
+          <span class="section-kicker">A LITTLE ABOUT NOIR</span>
+          <h2>قهوه فقط یک نوشیدنی نیست؛<br><em>یک حال خوبِ کوچک است.</em></h2>
+          <p>در NOIR، هر جزئیات برای ساختن تجربه‌ای آرام، خوش‌طعم و به‌یادماندنی کنار هم قرار گرفته.</p>
+          <button class="outline-btn" data-page="about">بیشتر درباره ما <span>↙</span></button>
+        </div>
+        <div class="quick-about-orb"><span>NOIR</span><b>EST. 2024</b></div>
+      </section>
+      <div class="home-bottom">
+        <div><span class="section-kicker">EXPLORE THE MENU</span><h2>برای هر حال و هوا،<br>یک انتخاب خوشمزه.</h2></div>
+        <div class="category-cards">
+          <button class="category-card cold-card" data-page="cold"><span>01 / CHILLED</span><b>خنک و تازه</b><small>نوشیدنی‌های سرد <i>↙</i></small></button>
+          <button class="category-card hot-card" data-page="hot"><span>02 / WARM</span><b>گرم و آرام</b><small>قهوه و نوشیدنی گرم <i>↙</i></small></button>
+          <button class="category-card dessert-card" data-page="dessert"><span>03 / SWEET</span><b>یک پایان شیرین</b><small>کیک و دسر <i>↙</i></small></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="page menu-page" id="page-cold">
+      <div class="menu-heading"><div><span class="section-kicker">01 — CHILLED COLLECTION</span><h1>منوی <em>سرد</em></h1><p>خنک، تازه و پر از حس خوب.</p></div><div class="heading-stamp">NOIR<br><b>ICE BAR</b></div></div>
+      <div class="menu-banner cold-banner"><div><span>COOL MOMENTS</span><b>روزت را تازه کن.</b></div><img src="assets/blue-citrus.jpg" alt="نوشیدنی سرد"></div>
+      <div class="product-grid" id="coldProducts"></div>
+    </section>
+
+    <section class="page menu-page" id="page-hot">
+      <div class="menu-heading"><div><span class="section-kicker">02 — WARM COLLECTION</span><h1>منوی <em>گرم</em></h1><p>عطر قهوه، آرامش یک روز شلوغ.</p></div><div class="heading-stamp">NOIR<br><b>ROAST LAB</b></div></div>
+      <div class="menu-banner hot-banner"><div><span>BREWED WITH CARE</span><b>هر فنجان، یک داستان.</b></div><img src="assets/latte-art.jpg" alt="قهوه گرم"></div>
+      <div class="product-grid" id="hotProducts"></div>
+    </section>
+
+    <section class="page menu-page" id="page-dessert">
+      <div class="menu-heading"><div><span class="section-kicker">03 — SWEET COLLECTION</span><h1>دسر و <em>کیک</em></h1><p>برای شیرین‌تر شدن لحظه‌ها.</p></div><div class="heading-stamp">NOIR<br><b>PASTRY</b></div></div>
+      <div class="menu-banner dessert-banner"><div><span>MADE FOR YOUR MOOD</span><b>یک تکه خوشحالی.</b></div><img src="assets/cheesecake.jpg" alt="کیک شکلاتی"></div>
+      <div class="product-grid" id="dessertProducts"></div>
+    </section>
+  </main>
+
+  <section class="page about-page" id="page-about">
+      <div class="about-hero">
+        <div class="about-hero-text">
+          <span class="section-kicker">OUR STORY — NOIR CAFÉ</span>
+          <h1>داستان ما،<br><em>از یک فنجان شروع شد.</em></h1>
+          <p>ما باور داریم بهترین لحظه‌ها گاهی در ساده‌ترین چیزها پنهان شده‌اند؛ در عطر قهوه تازه، یک گفت‌وگوی طولانی و چند دقیقه دور شدن از شلوغی روز.</p>
+          <div class="about-signature">NOIR <span>·</span> COFFEE HOUSE</div>
+        </div>
+        <div class="about-photo"><img src="assets/latte-art.jpg" alt="قهوه در کافه نوآر"><div class="photo-caption">SLOW MOMENTS, GOOD COFFEE</div></div>
+      </div>
+      <div class="about-values">
+        <article><span>01</span><b>کیفیت در هر فنجان</b><p>انتخاب دقیق دانه‌ها و توجه به جزئیات در آماده‌سازی.</p></article>
+        <article><span>02</span><b>فضایی برای مکث</b><p>جایی برای قرارهای دوستانه، فکر کردن و نفس تازه کردن.</p></article>
+        <article><span>03</span><b>طعم‌های به‌یادماندنی</b><p>ترکیب‌های خاص در کنار انتخاب‌های کلاسیک و محبوب.</p></article>
+      </div>
+      <div class="location-section">
+        <div class="location-copy">
+          <span class="section-kicker">COME FIND US</span><h2>اینجا منتظرتیم.</h2>
+          <p>آدرس کافه را بعداً در این قسمت وارد کن تا مشتری‌ها راحت پیدایت کنند.</p>
+          <div class="contact-line"><span class="contact-icon">⌖</span><div><small>آدرس کافه</small><b>آدرس کافه به‌زودی اضافه می‌شود</b></div></div>
+          <div class="contact-line"><span class="contact-icon">◷</span><div><small>ساعت کاری</small><b>هر روز · ساعت کاری را وارد کنید</b></div></div>
+          <div class="contact-line"><span class="contact-icon">☎</span><div><small>شماره تماس</small><b class="placeholder-text">به‌زودی اعلام می‌شود</b></div></div>
+          <div class="social-row">
+            <a href="#" class="social-placeholder" aria-label="اینستاگرام">◎ <span>Instagram · به‌زودی</span></a>
+            <a href="#" class="social-placeholder" aria-label="تلگرام">➤ <span>Telegram · به‌زودی</span></a>
+            <a href="#" class="social-placeholder" aria-label="شماره تماس">☎ <span>Phone · به‌زودی</span></a>
+          </div>
+        </div>
+        <div class="map-card">
+          <div class="map-grid"></div><div class="map-route route-one"></div><div class="map-route route-two"></div>
+          <div class="map-pin"><span>✦</span></div>
+          <div class="map-label"><b>NOIR CAFÉ</b><small>YOUR NEXT FAVORITE PLACE</small></div>
+          <div class="map-coordinates">LOCATION · COMING SOON</div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-main"><div class="footer-brand">NOIR<span>•</span></div><p>یک مکث خوش‌طعم در شلوغی روز.</p>
+      <div class="footer-links"><button data-page="cold">منوی سرد</button><button data-page="hot">منوی گرم</button><button data-page="dessert">دسر و کیک</button><button data-page="about">درباره ما</button></div>
+      <div class="footer-social"><a href="#" aria-label="Instagram">◎</a><a href="#" aria-label="Telegram">➤</a><a href="#" aria-label="Phone">☎</a></div>
+    </div>
+    <small>Designed & crafted by <b>HesamDevLab</b></small>
+  </footer>
+
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-head"><div><span class="section-kicker">YOUR SELECTION</span><h2>سبد سفارش</h2></div><button id="closeCart" class="close-btn">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><div>▱</div><b>سبدت هنوز خالیه!</b><p>از منو یک انتخاب خوشمزه داشته باش.</p><button class="text-btn" data-page="hot">رفتن به منو ←</button></div>
+    <div class="cart-summary" id="cartSummary">
+      <div><span>جمع سفارش</span><b id="subtotal">۰ تومان</b></div>
+      <div><span>بسته‌بندی</span><b>رایگان</b></div>
+      <div class="total-row"><span>مبلغ قابل پرداخت</span><b id="total">۰ تومان</b></div>
+      <button class="checkout-btn" id="checkoutBtn">ثبت سفارش <span>←</span></button>
+      <small>این یک منوی نمایشی است؛ پرداخت واقعی انجام نمی‌شود.</small>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="checkoutModal">
+    <div class="checkout-modal">
+      <button class="close-btn modal-close" id="closeModal">×</button>
+      <span class="section-kicker">ORDER SUMMARY</span>
+      <h2>سفارش تو آماده‌ست.</h2>
+      <p>این فاکتور نمونه برای نمایش روند سفارش‌گیری طراحی شده است.</p>
+      <div id="invoiceLines" class="invoice-lines"></div>
+      <div class="invoice-total"><span>جمع کل</span><b id="invoiceTotal"></b></div>
+      <button class="btn-gold full-btn" id="finishOrder">متوجه شدم</button>
+    </div>
+  </div>
+
+  <div class="mobile-nav">
+    <button data-page="home" class="active"><span>⌂</span>خانه</button>
+    <button data-page="cold"><span>◉</span>سرد</button>
+    <button data-page="hot"><span>☕</span>گرم</button>
+    <button data-page="dessert"><span>✦</span>دسر</button>
+    <button data-page="about"><span>ⓘ</span>درباره</button>
+    <button id="mobileCart"><span>▱</span>سبد <i id="mobileCartCount">۰</i></button>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

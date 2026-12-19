@@ -1,84 +1,169 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080a10">
-  <meta name="description" content="HesamDevLab؛ طراحی وب‌سایت، وب‌اپلیکیشن، منوی دیجیتال، تجربه‌های سه‌بعدی و بازی‌سازی.">
-  <title>HesamDevLab | ایده‌ها رو دیجیتال می‌کنم</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11100f">
+  <title>NOIR Café | منوی کافه</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Estedad:wght@400;500;600;700;800;900&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="site-header wrap">
-    <a class="brand" href="#home" aria-label="HesamDevLab">
-      <span class="brand-mark">H</span><span class="brand-name">HesamDevLab<small>BUILD · CREATE · INNOVATE</small></span>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#" data-page="home" aria-label="صفحه اصلی">
+      <span class="brand-mark">N<span>•</span></span>
+      <span><b>NOIR</b><small>COFFEE HOUSE</small></span>
     </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو" aria-expanded="false">☰</button>
-    <nav class="nav" id="nav">
-      <a href="#about">درباره من</a><a href="#services">خدمات</a><a href="#work">نمونه‌کارها</a><a href="#contact">ارتباط</a>
+    <nav class="desktop-nav">
+      <button class="nav-link active" data-page="home">خانه</button>
+      <button class="nav-link" data-page="cold">نوشیدنی سرد</button>
+      <button class="nav-link" data-page="hot">نوشیدنی گرم</button>
+      <button class="nav-link" data-page="dessert">دسر و کیک</button>
+      <button class="nav-link" data-page="about">درباره ما</button>
     </nav>
-    <a class="header-cta" href="#contact">شروع یک همکاری <span>↗</span></a>
+    <button class="cart-top" id="openCart"><span class="bag-icon">▱</span><span>سبد سفارش</span><b id="cartCount">۰</b></button>
   </header>
 
   <main>
-    <section class="hero wrap" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow"><i></i> طراح و توسعه‌دهنده محصولات دیجیتال</div>
-        <p class="pre-title">سلام، من حسامم</p>
-        <h1>ایده‌ها رو<br><span>دیجیتال می‌کنم.</span></h1>
-        <p class="hero-description">پشت برند <b>HesamDevLab</b>، ایده‌ها رو به وب‌سایت‌ها، وب‌اپلیکیشن‌ها و تجربه‌های دیجیتال کاربردی و متفاوت تبدیل می‌کنم.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#work">دیدن پروژه‌ها <span>↗</span></a><a class="button button-ghost" href="#contact">ارتباط با من</a></div>
-        <div class="quick-facts"><div><strong>05<span>+</span></strong><small>حوزه فعالیت</small></div><div><strong>01</strong><small>ذهن همیشه در حال ساخت</small></div><div><strong>∞</strong><small>ایده برای تجربه بهتر</small></div></div>
-      </div>
-      <div class="portrait-column">
-        <div class="portrait-frame">
-          <span class="frame-corner corner-top"></span><span class="frame-corner corner-bottom"></span>
-          <img id="profilePreview" src="assets/profile.jpg" alt="حسام | HesamDevLab">
+    <section class="page active" id="page-home">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><i></i> یک تجربه، فراتر از قهوه</div>
+          <h1>لحظه‌ات را<br><em>خوش‌طعم</em> کن.</h1>
+          <p>از عطر اولین اسپرسو تا آخرین لقمه دسر؛ اینجا برای مکث‌های کوچک و حال خوب‌های بزرگ ساخته شده.</p>
+          <div class="hero-actions">
+            <button class="btn-gold" data-page="hot">دیدن منو <span>↙</span></button>
+            <span class="hero-note">SPECIALTY COFFEE · EST. 2024</span>
+          </div>
+          <div class="hero-stats"><div><b>۱۲+</b><small>ترکیب اختصاصی</small></div><div><b>۱۰۰٪</b><small>عشق به جزئیات</small></div><div><b>۰۱</b><small>جای همیشگی تو</small></div></div>
         </div>
-        <div class="float-note note-top">✦ خلاقیت در کنار تکنولوژی</div><div class="float-note note-bottom"><i></i> HESAMDEVLAB / PERSONAL BRAND</div>
+        <div class="hero-visual">
+          <div class="hero-orbit"></div>
+          <img src="assets/latte-art.jpg" alt="قهوه و فضای کافه">
+          <div class="floating-label"><span>NOIR SIGNATURE</span><b>Slow down.<br>Sip better.</b></div>
+          <div class="vertical-word">THE ART OF COFFEE</div>
+        </div>
+      </div>
+      <section class="quick-about">
+        <div class="quick-about-copy">
+          <span class="section-kicker">A LITTLE ABOUT NOIR</span>
+          <h2>قهوه فقط یک نوشیدنی نیست؛<br><em>یک حال خوبِ کوچک است.</em></h2>
+          <p>در NOIR، هر جزئیات برای ساختن تجربه‌ای آرام، خوش‌طعم و به‌یادماندنی کنار هم قرار گرفته.</p>
+          <button class="outline-btn" data-page="about">بیشتر درباره ما <span>↙</span></button>
+        </div>
+        <div class="quick-about-orb"><span>NOIR</span><b>EST. 2024</b></div>
+      </section>
+      <div class="home-bottom">
+        <div><span class="section-kicker">EXPLORE THE MENU</span><h2>برای هر حال و هوا،<br>یک انتخاب خوشمزه.</h2></div>
+        <div class="category-cards">
+          <button class="category-card cold-card" data-page="cold"><span>01 / CHILLED</span><b>خنک و تازه</b><small>نوشیدنی‌های سرد <i>↙</i></small></button>
+          <button class="category-card hot-card" data-page="hot"><span>02 / WARM</span><b>گرم و آرام</b><small>قهوه و نوشیدنی گرم <i>↙</i></small></button>
+          <button class="category-card dessert-card" data-page="dessert"><span>03 / SWEET</span><b>یک پایان شیرین</b><small>کیک و دسر <i>↙</i></small></button>
+        </div>
       </div>
     </section>
 
-    <section class="section wrap" id="about">
-      <div class="section-heading"><div><span class="section-kicker">01 — ABOUT ME</span><h2>از یک ایده تا یک تجربه واقعی.</h2></div><p>ترکیبی از نگاه خلاق، یادگیری مداوم و ساختن محصولاتی که واقعاً به کار می‌آیند.</p></div>
-      <div class="about-grid">
-        <div class="about-text"><p>من <b>حسام</b> هستم؛ سازنده و توسعه‌دهنده مستقل در مسیر ساخت محصولات دیجیتال. برای من کدنویسی فقط نوشتن چند خط دستور نیست؛ راهیه برای حل مسئله، ساختن چیزهای تازه و تبدیل ایده‌های خام به محصول.</p><p>در <b>HesamDevLab</b> روی پروژه‌هایی کار می‌کنم که طراحی چشم‌نواز و کاربرد واقعی رو کنار هم قرار می‌دن؛ از ابزارهای کسب‌وکارهای کوچک تا تجربه‌های تعاملی وب و بازی.</p></div>
-        <div class="tech-panel"><h3>زمینه‌های فعالیت و ابزارها</h3><div class="chips"><span>HTML & CSS</span><span>JavaScript</span><span>Python</span><span>Supabase</span><span>GitHub</span><span>Responsive UI</span><span>Web Apps</span><span>Game Projects</span></div></div>
-      </div>
+    <section class="page menu-page" id="page-cold">
+      <div class="menu-heading"><div><span class="section-kicker">01 — CHILLED COLLECTION</span><h1>منوی <em>سرد</em></h1><p>خنک، تازه و پر از حس خوب.</p></div><div class="heading-stamp">NOIR<br><b>ICE BAR</b></div></div>
+      <div class="menu-banner cold-banner"><div><span>COOL MOMENTS</span><b>روزت را تازه کن.</b></div><img src="assets/blue-citrus.jpg" alt="نوشیدنی سرد"></div>
+      <div class="product-grid" id="coldProducts"></div>
     </section>
 
-    <section class="section wrap" id="services">
-      <div class="section-heading"><div><span class="section-kicker">02 — WHAT I DO</span><h2>چه کاری از دستم برمیاد؟</h2></div><p>از طراحی ظاهر تا پیاده‌سازی تجربه‌ای که کاربر دوست داشته باشه باهاش کار کنه.</p></div>
-      <div class="service-grid">
-        <article class="service-card"><span class="service-icon">↗</span><small>01 / SERVICE</small><h3>طراحی وب‌سایت</h3><p>وب‌سایت‌های مدرن، سریع و واکنش‌گرا با هویت بصری اختصاصی.</p></article>
-        <article class="service-card"><span class="service-icon">⌘</span><small>02 / SERVICE</small><h3>وب‌اپلیکیشن</h3><p>ابزارهای تحت وب تعاملی برای ساده‌تر کردن تجربه کاربران و کسب‌وکارها.</p></article>
-        <article class="service-card"><span class="service-icon">▤</span><small>03 / SERVICE</small><h3>منوی دیجیتال</h3><p>منوی آنلاین کافه و رستوران با QR Code؛ جایگزینی کاربردی برای منوی کاغذی.</p></article>
-        <article class="service-card"><span class="service-icon">◈</span><small>04 / SERVICE</small><h3>تجربه‌های سه‌بعدی</h3><p>ایده‌های متفاوت و تجربه‌های بصری تعاملی در فضای وب.</p></article>
-        <article class="service-card"><span class="service-icon">✳</span><small>05 / SERVICE</small><h3>بازی‌سازی</h3><p>ساخت بازی‌های مستقل با تمرکز بر ایده، جزئیات و تجربه بازیکن.</p></article>
-      </div>
+    <section class="page menu-page" id="page-hot">
+      <div class="menu-heading"><div><span class="section-kicker">02 — WARM COLLECTION</span><h1>منوی <em>گرم</em></h1><p>عطر قهوه، آرامش یک روز شلوغ.</p></div><div class="heading-stamp">NOIR<br><b>ROAST LAB</b></div></div>
+      <div class="menu-banner hot-banner"><div><span>BREWED WITH CARE</span><b>هر فنجان، یک داستان.</b></div><img src="assets/latte-art.jpg" alt="قهوه گرم"></div>
+      <div class="product-grid" id="hotProducts"></div>
     </section>
 
-    <section class="section wrap" id="work">
-      <div class="section-heading work-heading"><div><span class="section-kicker">03 — SELECTED WORK</span><h2>چند ایده که جان گرفتند.</h2></div><div class="filters"><button class="filter active" data-filter="all">همه</button><button class="filter" data-filter="webapp">وب‌اپلیکیشن</button><button class="filter" data-filter="game">بازی‌سازی</button></div></div>
-      <div class="project-grid">
-        <a class="project-card project-link" data-type="webapp" href="https://hesamdevlab.github.io/menova/" target="_blank" rel="noopener noreferrer" aria-label="مشاهده پروژه منووا"><div class="project-art art-menova"><span>M</span><small>HESAMDEVLAB / PROJECT</small></div><div class="project-info"><div class="project-meta"><span>منوی دیجیتال</span><span>✦ منتخب</span></div><h3>MENOVA</h3><p>منوی دیجیتال برای کافه‌ها و رستوران‌ها؛ تجربه‌ای ساده، سریع و بدون منوی کاغذی.</p><div class="project-foot"><span>وضعیت پروژه</span><b>در حال توسعه</b></div></div></article>
-        <a class="project-card project-link" data-type="webapp" href="https://hesamdevlab.github.io/modessa/" target="_blank" rel="noopener noreferrer" aria-label="مشاهده پروژه مودسا"><div class="project-art art-modessa"><span>✳</span><small>HESAMDEVLAB / PROJECT</small></div><div class="project-info"><div class="project-meta"><span>محصول دیجیتال</span><span>✦ منتخب</span></div><h3>MODESSA</h3><p>یک همراه دیجیتال با پنل کاربری، ثبت اطلاعات و ارتباط میان کاربران.</p><div class="project-foot"><span>وضعیت پروژه</span><b>پروژه شخصی</b></div></div></a>
-        <a class="project-card project-link" data-type="game" href="https://hesamdevlab.github.io/treasure-game/" target="_blank" rel="noopener noreferrer" aria-label="اجرای بازی Treasure Game"><div class="project-art art-game"><span>◇</span><small>HESAMDEVLAB / PROJECT</small></div><div class="project-info"><div class="project-meta"><span>بازی تحت وب</span><span>✦ منتخب</span></div><h3>TREASURE GAME</h3><p>بازی ماجراجویی با حالت تک‌نفره و چندنفره، امتیاز و جدول رتبه‌بندی.</p><div class="project-foot"><span>وضعیت پروژه</span><b>نسخه منتشرشده</b></div></div></a>
-      </div>
+    <section class="page menu-page" id="page-dessert">
+      <div class="menu-heading"><div><span class="section-kicker">03 — SWEET COLLECTION</span><h1>دسر و <em>کیک</em></h1><p>برای شیرین‌تر شدن لحظه‌ها.</p></div><div class="heading-stamp">NOIR<br><b>PASTRY</b></div></div>
+      <div class="menu-banner dessert-banner"><div><span>MADE FOR YOUR MOOD</span><b>یک تکه خوشحالی.</b></div><img src="assets/cheesecake.jpg" alt="کیک شکلاتی"></div>
+      <div class="product-grid" id="dessertProducts"></div>
     </section>
-
-    <section class="section wrap">
-      <div class="section-heading"><div><span class="section-kicker">04 — THE PROCESS</span><h2>مسیر همکاری با من.</h2></div><p>شفاف، مرحله‌به‌مرحله و با تمرکز روی نتیجه.</p></div>
-      <div class="process-grid"><article><small>STEP 01</small><h3>شنیدن ایده</h3><p>نیاز، هدف و مسئله پروژه رو دقیق می‌شناسم.</p></article><article><small>STEP 02</small><h3>طراحی مسیر</h3><p>ساختار و تجربه مناسب برای محصول مشخص می‌شه.</p></article><article><small>STEP 03</small><h3>ساخت و توسعه</h3><p>ایده به یک محصول قابل استفاده تبدیل می‌شه.</p></article><article><small>STEP 04</small><h3>تحویل و بهبود</h3><p>جزئیات بررسی می‌شن تا خروجی آماده استفاده باشه.</p></article></div>
-    </section>
-
-    <section class="section wrap" id="contact"><div class="contact-panel"><div><span class="section-kicker">05 — LET'S CONNECT</span><h2>ایده‌ای توی ذهنته؟<br>بیا درباره‌ش حرف بزنیم.</h2><p>برای همکاری، سفارش پروژه یا گفت‌وگو درباره یک ایده، از راه‌های زیر با من در ارتباط باش.</p></div><div class="contact-links"><a href="https://instagram.com/hesamdevlab" target="_blank" rel="noopener noreferrer"><span>◎</span><div><small>INSTAGRAM</small><b>@hesamdevlab</b></div><i>↗</i></a><a href="https://t.me/imi_hesam" target="_blank" rel="noopener noreferrer"><span>➤</span><div><small>TELEGRAM</small><b>@imi_hesam</b></div><i>↗</i></a><a href="tel:+989033340387"><span>☎</span><div><small>PHONE</small><b dir="ltr">+98 903 334 0387</b></div><i>↗</i></a></div></div></section>
   </main>
-  <footer class="footer wrap"><b>HesamDevLab</b><span>طراحی و توسعه HesamDevLab</span><a href="#home">بازگشت به بالا ↑</a><small>© <span id="year"></span> HesamDevLab. All rights reserved.</small></footer>
-  <script src="script.js"></script>
+
+  <section class="page about-page" id="page-about">
+      <div class="about-hero">
+        <div class="about-hero-text">
+          <span class="section-kicker">OUR STORY — NOIR CAFÉ</span>
+          <h1>داستان ما،<br><em>از یک فنجان شروع شد.</em></h1>
+          <p>ما باور داریم بهترین لحظه‌ها گاهی در ساده‌ترین چیزها پنهان شده‌اند؛ در عطر قهوه تازه، یک گفت‌وگوی طولانی و چند دقیقه دور شدن از شلوغی روز.</p>
+          <div class="about-signature">NOIR <span>·</span> COFFEE HOUSE</div>
+        </div>
+        <div class="about-photo"><img src="assets/latte-art.jpg" alt="قهوه در کافه نوآر"><div class="photo-caption">SLOW MOMENTS, GOOD COFFEE</div></div>
+      </div>
+      <div class="about-values">
+        <article><span>01</span><b>کیفیت در هر فنجان</b><p>انتخاب دقیق دانه‌ها و توجه به جزئیات در آماده‌سازی.</p></article>
+        <article><span>02</span><b>فضایی برای مکث</b><p>جایی برای قرارهای دوستانه، فکر کردن و نفس تازه کردن.</p></article>
+        <article><span>03</span><b>طعم‌های به‌یادماندنی</b><p>ترکیب‌های خاص در کنار انتخاب‌های کلاسیک و محبوب.</p></article>
+      </div>
+      <div class="location-section">
+        <div class="location-copy">
+          <span class="section-kicker">COME FIND US</span><h2>اینجا منتظرتیم.</h2>
+          <p>آدرس کافه را بعداً در این قسمت وارد کن تا مشتری‌ها راحت پیدایت کنند.</p>
+          <div class="contact-line"><span class="contact-icon">⌖</span><div><small>آدرس کافه</small><b>آدرس کافه به‌زودی اضافه می‌شود</b></div></div>
+          <div class="contact-line"><span class="contact-icon">◷</span><div><small>ساعت کاری</small><b>هر روز · ساعت کاری را وارد کنید</b></div></div>
+          <div class="contact-line"><span class="contact-icon">☎</span><div><small>شماره تماس</small><b class="placeholder-text">به‌زودی اعلام می‌شود</b></div></div>
+          <div class="social-row">
+            <a href="#" class="social-placeholder" aria-label="اینستاگرام">◎ <span>Instagram · به‌زودی</span></a>
+            <a href="#" class="social-placeholder" aria-label="تلگرام">➤ <span>Telegram · به‌زودی</span></a>
+            <a href="#" class="social-placeholder" aria-label="شماره تماس">☎ <span>Phone · به‌زودی</span></a>
+          </div>
+        </div>
+        <div class="map-card">
+          <div class="map-grid"></div><div class="map-route route-one"></div><div class="map-route route-two"></div>
+          <div class="map-pin"><span>✦</span></div>
+          <div class="map-label"><b>NOIR CAFÉ</b><small>YOUR NEXT FAVORITE PLACE</small></div>
+          <div class="map-coordinates">LOCATION · COMING SOON</div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-main"><div class="footer-brand">NOIR<span>•</span></div><p>یک مکث خوش‌طعم در شلوغی روز.</p>
+      <div class="footer-links"><button data-page="cold">منوی سرد</button><button data-page="hot">منوی گرم</button><button data-page="dessert">دسر و کیک</button><button data-page="about">درباره ما</button></div>
+      <div class="footer-social"><a href="#" aria-label="Instagram">◎</a><a href="#" aria-label="Telegram">➤</a><a href="#" aria-label="Phone">☎</a></div>
+    </div>
+    <small>Designed & crafted by <b>HesamDevLab</b></small>
+  </footer>
+
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-head"><div><span class="section-kicker">YOUR SELECTION</span><h2>سبد سفارش</h2></div><button id="closeCart" class="close-btn">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><div>▱</div><b>سبدت هنوز خالیه!</b><p>از منو یک انتخاب خوشمزه داشته باش.</p><button class="text-btn" data-page="hot">رفتن به منو ←</button></div>
+    <div class="cart-summary" id="cartSummary">
+      <div><span>جمع سفارش</span><b id="subtotal">۰ تومان</b></div>
+      <div><span>بسته‌بندی</span><b>رایگان</b></div>
+      <div class="total-row"><span>مبلغ قابل پرداخت</span><b id="total">۰ تومان</b></div>
+      <button class="checkout-btn" id="checkoutBtn">ثبت سفارش <span>←</span></button>
+      <small>این یک منوی نمایشی است؛ پرداخت واقعی انجام نمی‌شود.</small>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="checkoutModal">
+    <div class="checkout-modal">
+      <button class="close-btn modal-close" id="closeModal">×</button>
+      <span class="section-kicker">ORDER SUMMARY</span>
+      <h2>سفارش تو آماده‌ست.</h2>
+      <p>این فاکتور نمونه برای نمایش روند سفارش‌گیری طراحی شده است.</p>
+      <div id="invoiceLines" class="invoice-lines"></div>
+      <div class="invoice-total"><span>جمع کل</span><b id="invoiceTotal"></b></div>
+      <button class="btn-gold full-btn" id="finishOrder">متوجه شدم</button>
+    </div>
+  </div>
+
+  <div class="mobile-nav">
+    <button data-page="home" class="active"><span>⌂</span>خانه</button>
+    <button data-page="cold"><span>◉</span>سرد</button>
+    <button data-page="hot"><span>☕</span>گرم</button>
+    <button data-page="dessert"><span>✦</span>دسر</button>
+    <button data-page="about"><span>ⓘ</span>درباره</button>
+    <button id="mobileCart"><span>▱</span>سبد <i id="mobileCartCount">۰</i></button>
+  </div>
+  <script src="app.js"></script>
 </body>
 </html>
